@@ -1,5 +1,11 @@
 # Proyecto Semana 05 — Tarjetas de Producto
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Descripción
 
 Crea una página de catálogo con tarjetas de producto utilizando el Box Model correctamente. Cada tarjeta debe mostrar imagen, nombre, precio y botón. El layout principal usa un grid de 3 columnas.

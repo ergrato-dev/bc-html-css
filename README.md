@@ -46,6 +46,22 @@ HTML y CSS son los pilares de cualquier interfaz web. Antes de usar frameworks c
 
 ---
 
+<!-- uso-ia:inicio -->
+## 🤖 Uso de IA e integridad académica
+
+> [!IMPORTANT]
+> **Puedes usar IA, pero es obligatorio declararla y citarla.** Toda entrega incluye un archivo
+> `USO-IA.md`, también si no usaste IA. Sin esa declaración, la entrega no se evalúa. Ocultar el uso de
+> IA se trata como plagio.
+
+- 📜 [Política de uso de IA](docs/uso-de-ia.md): qué se declara, cómo se cita y cómo afecta la evaluación.
+- 📝 [Plantilla `USO-IA.md`](docs/plantillas/USO-IA.md): cópiala en cada entrega.
+
+Este material se elaboró con asistencia de IA generativa. El autor del bootcamp responde por su contenido.
+<!-- uso-ia:fin -->
+
+---
+
 ## 🗓️ Estructura del Bootcamp
 
 |           Etapa           | Semanas |  Horas | Temas Principales                                          |

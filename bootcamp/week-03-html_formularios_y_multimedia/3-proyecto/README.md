@@ -1,5 +1,11 @@
 # Proyecto Semana 03 — Formulario de Registro con Multimedia
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Crear una página de registro para una conferencia/evento que incluya: formulario completo y accesible, tabla de precios de entradas, y video/audio de presentación del evento.

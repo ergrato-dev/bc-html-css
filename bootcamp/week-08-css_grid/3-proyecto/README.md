@@ -4,6 +4,12 @@ Dashboard de administración construido con CSS Grid. Consolida `grid-template-a
 
 ---
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Implementar un panel de administración completo usando únicamente CSS Grid como sistema de layout, con una estructura semántica en HTML5.

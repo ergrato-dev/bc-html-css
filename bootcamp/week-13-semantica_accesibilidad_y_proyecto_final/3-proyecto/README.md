@@ -1,5 +1,11 @@
 # Proyecto Final — Portfolio Personal
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Descripción
 
 Construye tu **portfolio profesional** aplicando todas las técnicas aprendidas durante el bootcamp: HTML5 semántico, CSS moderno con Custom Properties, Flexbox, Grid, diseño responsive mobile-first, accesibilidad y SEO básico.

@@ -1,5 +1,11 @@
 # Proyecto Semana 02 — Mi CV en HTML
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Crear un curriculum vitae personal en HTML semántico puro, sin CSS frameworks, aplicando todos los conceptos de la semana: estructura HTML5, etiquetas semánticas, headings, listas, enlaces e imágenes.
